@@ -21,10 +21,15 @@ Machine learning for Earth Sciences F2026-S2027 by [Mikhail Krinitskiy](https://
 | ДЗ №1 | 06.10.2026<br />дедлайн: **28.10.2026** | Постановка задач машинного обучения в науках о Земле | [описание](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/HW01/HW01-README.md)<br />[доска достижений](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/HW01/leaderboard.md) |
 | Лекция 5 | 13.10.2026 |  | [материалы]()<br />[видеозапись](https://ml4es.ru/links/2026-10-13-ML4ES2026-Lect05) |
 | Лекция 6 | --- |  | [материалы]()<br />[видеозапись]() |
-| Лекция 7 | 03.11.2025 |  | [материалы]()<br />[видеозапись](https://ml4es.ru/links/2026-11-03-ML4ES2026-Lect07) |
-| Лекция 8 | 10.11.2025 | Оценка неопределенностей в задачах машинного обучения.<br />Метод Bootstrap. | [материалы](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/Lect08)<br />[видеозапись](https://ml4es.ru/links/2026-11-10-ML4ES2026-Lect08) |
+| Лекция 7 | 03.11.2026 |  | [материалы]()<br />[видеозапись](https://ml4es.ru/links/2026-11-03-ML4ES2026-Lect07) |
+| Лекция 8 | 10.11.2026 | Оценка неопределенностей в задачах машинного обучения.<br />Метод Bootstrap. | [материалы](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/Lect08)<br />[видеозапись](https://ml4es.ru/links/2026-11-10-ML4ES2026-Lect08) |
 | ДЗ №2 | 17.11.2026<br />дедлайн: **01.12.2026** | Оценка неопределенностей моделей машинного обучения в подходе Bootstrap | [описание](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/HW02/README.md) |
+| Лекция 9 | 17.11.2026 | Градиентная оптимизация функций потерь параметрических моделей МО | [материалы](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/Lect09)<br />[видеозапись](https://ml4es.ru/links/2026-11-17-ML4ES2026-Lect09) |
+| Лекция 10 | 24.11.2026 | Семинар: применение моделей МО в задаче прогноза временного ряда | [материалы](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/Lect10)<br />[видеозапись](https://ml4es.ru/links/2026-11-24-ML4ES2026-Lect10) |
+| Лекция 11 | 08.12.2026 | Интерпретация моделей МО: значимость признаков | [материалы](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/Lect11)<br />[видеозапись](https://ml4es.ru/links/2026-12-08-ML4ES2026-Lect11) |
 
+
+https://ml4es.ru/links/2026-12-08-ML4ES2026-Lect11
 
 
 ### Рекомендуемая литература
