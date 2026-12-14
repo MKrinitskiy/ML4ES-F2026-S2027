@@ -29,9 +29,6 @@ Machine learning for Earth Sciences F2026-S2027 by [Mikhail Krinitskiy](https://
 | Лекция 11 | 08.12.2026 | Интерпретация моделей МО: значимость признаков | [материалы](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/Lect11)<br />[видеозапись](https://ml4es.ru/links/2026-12-08-ML4ES2026-Lect11) |
 
 
-https://ml4es.ru/links/2026-12-08-ML4ES2026-Lect11
-
-
 ### Рекомендуемая литература
 
 - *Мэрфи К.П.* Вероятностное машинное обучение. Введение. М.: ДМК Пресс, 2022. 990 с.
