@@ -5,3 +5,4 @@
 | Name | Score | Weighted score | Late days | Final score |
 |---|---:|---:|---:|---:|
 | Екатерина Дьякова | [94](./score-breakdown.md#екатерина-дьякова) | 94 | 0 | **94** |
+| Константин Еремин | [0](./score-breakdown.md#константин-еремин) | 0 | — | **0** |
