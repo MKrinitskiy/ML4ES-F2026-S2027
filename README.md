@@ -7,7 +7,11 @@ Machine learning for Earth Sciences F2026-S2027 by [Mikhail Krinitskiy](https://
 
 [Правила распространения источников](./resources_policy.md)<br />
 
+## Результаты за I семестр
 
+[Сводная таблица баллов, допусков и зачётов](./leaderboard_1semester.md)
+
+За три домашних задания можно набрать до 300 баллов. Для допуска к зачёту нужно не менее 75 баллов, для автоматического зачёта — не менее 225.
 
 -------
 
@@ -27,6 +31,7 @@ Machine learning for Earth Sciences F2026-S2027 by [Mikhail Krinitskiy](https://
 | Лекция 9 | 17.11.2026 | Градиентная оптимизация функций потерь параметрических моделей МО | [материалы](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/Lect09)<br />[видеозапись](https://ml4es.ru/links/2026-11-17-ML4ES2026-Lect09) |
 | Лекция 10 | 24.11.2026 | Семинар: применение моделей МО в задаче прогноза временного ряда | [материалы](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/Lect10)<br />[видеозапись](https://ml4es.ru/links/2026-11-24-ML4ES2026-Lect10) |
 | Лекция 11 | 08.12.2026 | Интерпретация моделей МО: значимость признаков | [материалы](https://github.com/MKrinitskiy/ML4ES-F2026-S2027/tree/main/Lect11)<br />[видеозапись](https://ml4es.ru/links/2026-12-08-ML4ES2026-Lect11) |
+| **Итоги I семестра** | | Баллы за ДЗ № 1, № 2 и № 3, допуск к зачёту и автозачёт | [Сводная таблица](./leaderboard_1semester.md) |
 
 
 ### Рекомендуемая литература
